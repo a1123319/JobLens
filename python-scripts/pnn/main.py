@@ -346,8 +346,8 @@ def main():
     if len(sys.argv) == 4 and sys.argv[3].strip().lower() in ("proxy", "--proxy"):
         use_proxy = True
 
-    user = os.environ['MYSQL_USER']
-    password = os.environ['MYSQL_PASS']
+    user = os.environ.get('MYSQL_USER', 'root')
+    password = os.environ.get('MYSQL_PASS', '')
     ip = os.environ.get('MYSQL_IP', "localhost")
     rss_url = "https://news.pts.org.tw/xml/newsfeed.xml"
     session = Session()
