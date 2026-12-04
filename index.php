@@ -236,6 +236,14 @@ try {
                 href: "supply-chain/other.php",
                 name: "其他",
                 icon: "assets/other.png",
+            },{
+                href: "supply-chain/electrical-machinery.php",
+                name: "電機機械",
+                icon: "assets/electrical-machinery.svg",
+            },{
+                href: "supply-chain/flat-display.php",
+                name: "平面顯示器",
+                icon: "assets/flat-display.svg",
             }
         ]
 
