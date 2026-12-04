@@ -99,49 +99,49 @@ $category = "電機機械";
                                     <div class="w-10 h-10 rounded-full bg-purple-50 text-purple-500 flex items-center justify-center text-lg flex-shrink-0">
                                         <i class="fa-solid fa-industry"></i>
                                     </div>
-                                    <h5 class="font-bold text-slate-700 text-sm leading-snug">金屬加工用機械</h5>
+                                    <h5 class="font-bold text-slate-700 leading-snug">金屬加工用機械</h5>
                                 </div>
                                 <div onclick="toggleCompanyList(companySectors, '手工具機', 'purple')" class="cursor-pointer bg-white border border-slate-200 hover:border-purple-400 hover:bg-purple-50 rounded-lg p-4 transition-all flex items-center gap-3 hover:-translate-y-1 shadow-sm">
                                     <div class="w-10 h-10 rounded-full bg-purple-50 text-purple-500 flex items-center justify-center text-lg flex-shrink-0">
                                         <i class="fa-solid fa-hammer"></i>
                                     </div>
-                                    <h5 class="font-bold text-slate-700 text-sm leading-snug">手工具機</h5>
+                                    <h5 class="font-bold text-slate-700 leading-snug">手工具機</h5>
                                 </div>
                                 <div onclick="toggleCompanyList(companySectors, '輸送機械及零配件', 'purple')" class="cursor-pointer bg-white border border-slate-200 hover:border-purple-400 hover:bg-purple-50 rounded-lg p-4 transition-all flex items-center gap-3 hover:-translate-y-1 shadow-sm">
                                     <div class="w-10 h-10 rounded-full bg-purple-50 text-purple-500 flex items-center justify-center text-lg flex-shrink-0">
                                         <i class="fa-solid fa-boxes-stacked"></i>
                                     </div>
-                                    <h5 class="font-bold text-slate-700 text-sm leading-snug">輸送機械及零配件</h5>
+                                    <h5 class="font-bold text-slate-700 leading-snug">輸送機械及零配件</h5>
                                 </div>
                                 <div onclick="toggleCompanyList(companySectors, '自動販賣機', 'purple')" class="cursor-pointer bg-white border border-slate-200 hover:border-purple-400 hover:bg-purple-50 rounded-lg p-4 transition-all flex items-center gap-3 hover:-translate-y-1 shadow-sm">
                                     <div class="w-10 h-10 rounded-full bg-purple-50 text-purple-500 flex items-center justify-center text-lg flex-shrink-0">
                                         <i class="fa-solid fa-store"></i>
                                     </div>
-                                    <h5 class="font-bold text-slate-700 text-sm leading-snug">自動販賣機</h5>
+                                    <h5 class="font-bold text-slate-700 leading-snug">自動販賣機</h5>
                                 </div>
                                 <div onclick="toggleCompanyList(companySectors, '車用機械傳動設備及零配件', 'purple')" class="cursor-pointer bg-white border border-slate-200 hover:border-purple-400 hover:bg-purple-50 rounded-lg p-4 transition-all flex items-center gap-3 hover:-translate-y-1 shadow-sm">
                                     <div class="w-10 h-10 rounded-full bg-purple-50 text-purple-500 flex items-center justify-center text-lg flex-shrink-0">
                                         <i class="fa-solid fa-car"></i>
                                     </div>
-                                    <h5 class="font-bold text-slate-700 text-sm leading-snug">車用機械傳動設備及零配件</h5>
+                                    <h5 class="font-bold text-slate-700 leading-snug">車用機械傳動設備及零配件</h5>
                                 </div>
                                 <div onclick="toggleCompanyList(companySectors, '冷凍空調設備及零件', 'purple')" class="cursor-pointer bg-white border border-slate-200 hover:border-purple-400 hover:bg-purple-50 rounded-lg p-4 transition-all flex items-center gap-3 hover:-translate-y-1 shadow-sm">
                                     <div class="w-10 h-10 rounded-full bg-purple-50 text-purple-500 flex items-center justify-center text-lg flex-shrink-0">
                                         <i class="fa-solid fa-snowflake"></i>
                                     </div>
-                                    <h5 class="font-bold text-slate-700 text-sm leading-snug">冷凍空調設備及零件</h5>
+                                    <h5 class="font-bold text-slate-700 leading-snug">冷凍空調設備及零件</h5>
                                 </div>
                                 <div onclick="toggleCompanyList(companySectors, '機電系統工程', 'purple')" class="cursor-pointer bg-white border border-slate-200 hover:border-purple-400 hover:bg-purple-50 rounded-lg p-4 transition-all flex items-center gap-3 hover:-translate-y-1 shadow-sm">
                                     <div class="w-10 h-10 rounded-full bg-purple-50 text-purple-500 flex items-center justify-center text-lg flex-shrink-0">
                                         <i class="fa-solid fa-bolt"></i>
                                     </div>
-                                    <h5 class="font-bold text-slate-700 text-sm leading-snug">機電系統工程</h5>
+                                    <h5 class="font-bold text-slate-700 leading-snug">機電系統工程</h5>
                                 </div>
                                 <div onclick="toggleCompanyList(companySectors, '金屬加工處理', 'purple')" class="cursor-pointer bg-white border border-slate-200 hover:border-purple-400 hover:bg-purple-50 rounded-lg p-4 transition-all flex items-center gap-3 hover:-translate-y-1 shadow-sm">
                                     <div class="w-10 h-10 rounded-full bg-purple-50 text-purple-500 flex items-center justify-center text-lg flex-shrink-0">
                                         <i class="fa-solid fa-fire-burner"></i>
                                     </div>
-                                    <h5 class="font-bold text-slate-700 text-sm leading-snug">金屬加工處理</h5>
+                                    <h5 class="font-bold text-slate-700 leading-snug">金屬加工處理</h5>
                                 </div>
                                 <div onclick="toggleCompanyList(companySectors, '專用機械', 'purple')" class="sm:col-span-2 cursor-pointer bg-white border border-slate-200 hover:border-purple-400 hover:bg-purple-50 rounded-lg p-5 transition-all flex items-center gap-4 hover:-translate-y-1 shadow-sm">
                                     <div class="w-10 h-10 rounded-full bg-purple-50 text-purple-500 flex items-center justify-center text-lg flex-shrink-0">
