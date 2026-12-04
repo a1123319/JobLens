@@ -217,11 +217,21 @@ $stmt = $pdo->prepare("SELECT * FROM comment WHERE CompanyId = ?");
 $stmt->execute([$company['Id']]);
 $comments = $stmt->fetchAll(PDO::FETCH_ASSOC);
 
-$news = searchNews($pdo, $company['Name'], 10);
-
 $stmt = $pdo->prepare("SELECT * FROM nickname WHERE CompanyId = ?");
 $stmt->execute([$company['Id']]);
 $nicknames = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+$news = searchNews($pdo, $company['Name'], 10);
+
+foreach ($nicknames as $nickname) {
+    $length = count($news);
+
+    if ($length >= 10) {
+        break;
+    }
+
+    $news = array_merge($news, searchNews($pdo, $nickname['Name'], 10 - $length));
+}
 
 // Word cloud: use the per-term sentiment produced during comment review.
 // Change this version only after a complete re-analysis has been imported.
