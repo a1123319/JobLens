@@ -31,7 +31,7 @@ try {
 
     // Fetch data for the leaderboard (getting the most recent year available per company)
     $query = "
-        SELECT 
+        SELECT DISTINCT
             c.Id,
             c.Name,
             s.Average,
@@ -102,16 +102,16 @@ $jsonData = json_encode($rawData, JSON_UNESCAPED_UNICODE | JSON_NUMERIC_CHECK);
                     </select>
                 </div>
                 <div class="flex gap-4 w-full lg:w-auto">
-                    <div class="flex items-center gap-2 flex-1">
-                        <label class="text-xs font-bold text-slate-500 uppercase">範圍</label>
+                    <div class="flex items-center gap-2 flex-auto">
+                        <label class="text-xs font-bold text-slate-500 uppercase shrink-0">範圍</label>
                         <select id="filter-scope" onchange="resetToTargetCompanyPage()" class="w-full p-2 rounded border border-slate-300 text-sm focus:ring-2 focus:ring-cyan-500 focus:outline-none shadow-sm cursor-pointer">
                             <option value="category" id="opt-category" selected>同產業</option>
                             <option value="sector" id="opt-sector">同類股</option>
                             <option value="all">全產業</option>
                         </select>
                     </div>
-                    <div class="flex items-center gap-2 flex-1">
-                        <label class="text-xs font-bold text-slate-500 uppercase">排序</label>
+                    <div class="flex items-center gap-2 flex-auto">
+                        <label class="text-xs font-bold text-slate-500 uppercase shrink-0">排序</label>
                         <select id="filter-order" onchange="resetToTargetCompanyPage()" class="w-full p-2 rounded border border-slate-300 text-sm focus:ring-2 focus:ring-cyan-500 focus:outline-none shadow-sm cursor-pointer">
                             <option value="desc" selected>由高到低</option>
                             <option value="asc">由低到高</option>
