@@ -247,13 +247,18 @@ $nicknames = $stmt->fetchAll(PDO::FETCH_ASSOC);
 $news = searchNews($pdo, $company['Name'], 10);
 
 foreach ($nicknames as $nickname) {
+    $name = $nickname['Name'];
+    if (strlen($name) == 1 and preg_match("/\w/", $name)) {
+        continue;
+    }
+
     $length = count($news);
 
     if ($length >= 10) {
         break;
     }
 
-    $news = array_merge($news, searchNews($pdo, $nickname['Name'], 10 - $length));
+    $news = array_merge($news, searchNews($pdo, $name, 10 - $length));
 }
 
 // Word cloud: use the per-term sentiment produced during comment review.
