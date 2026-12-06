@@ -970,8 +970,15 @@ foreach ($wordcloudData as $row) {
                         </div>
                     </div>
                     <!-- Right side: Word Cloud -->
-                    <div class="w-full lg:w-1/2 h-[380px] bg-slate-50 rounded-2xl border border-slate-200 shadow-inner flex items-center justify-center relative p-6">
-                        <canvas id="word-cloud-canvas"></canvas>
+                    <div class="w-full lg:w-1/2 <?= $finalWordsList ? 'h-[380px]' : 'min-h-[144px]' ?> bg-slate-50 rounded-2xl border border-slate-200 shadow-inner flex items-center justify-center relative p-6">
+                        <?php if ($finalWordsList): ?>
+                            <canvas id="word-cloud-canvas"></canvas>
+                        <?php else: ?>
+                            <div id="word-cloud-empty" class="text-center">
+                                <h4 class="font-bold text-slate-700 mb-1">暫無文字雲</h4>
+                                <p class="text-slate-600 text-sm max-w-xs leading-relaxed">目前沒有可顯示的職場關鍵詞。你仍可點選評論球上的小點查看留言。</p>
+                            </div>
+                        <?php endif; ?>
                     </div>
                 </div>
                 <!-- Bottom Row: Selected Comment details panel -->
