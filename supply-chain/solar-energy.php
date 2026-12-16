@@ -1,3 +1,5 @@
+// 「太陽能」的產業價值鏈地圖
+
 <?php
 require "util.php";
 

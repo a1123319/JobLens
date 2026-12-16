@@ -1,3 +1,5 @@
+// 「資通訊安全」的產業價值鏈地圖
+
 <?php
 require "util.php";
 
