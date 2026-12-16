@@ -1,3 +1,5 @@
+<!-- 系統共用函式庫 -->
+
 <?php 
 function nav($id = null) { ?>
     <nav class="bg-white text-slate-800 border-b border-slate-200 p-4 shadow-sm sticky top-0 z-50">

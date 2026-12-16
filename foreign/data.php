@@ -1,7 +1,6 @@
+<!-- 存取外國企業的薪資與ESG資料，再由search.php載入 -->
+
 <?php
-// 外國公司（company.Id >= 1000000）的薪資與 ESG 資料，由 search.php 載入。
-// 需要的變數：$pdo、$company。
-// 資料表若尚未建立（例如組員的資料庫還沒匯入 foreign*），一律視為沒有資料，不讓頁面出錯。
 
 function foreignQuery(PDO $pdo, string $sql, array $params = []): array {
     try {
