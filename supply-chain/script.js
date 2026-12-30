@@ -1,3 +1,5 @@
+// 構築產業鏈地圖的共用函式庫
+
 function banner(title, subtitle) {
 	const headerHTML = `
         <header class="bg-sky-50 border-b border-sky-100 text-slate-800 py-10 px-4">
