@@ -1,3 +1,5 @@
+<!-- 系統共用函式庫 -->
+
 <?php
 function nav($id = null)
 {

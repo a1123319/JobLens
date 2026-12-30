@@ -1,6 +1,6 @@
+<!-- 外國企業的薪資、排名、職安、ESG 區塊，取代 search.php 對應的四個區塊 - -->
+
 <?php
-// 外國公司的薪資、排名、職安、ESG 區塊，取代 search.php 對應的四個 section。
-// section id 與原頁面相同，側邊導覽不需修改；canvas id 則不同，原頁面的圖表程式會自動略過。
 $fSrc = $foreignSourceLabels[$foreignSalarySource] ?? null;
 $fCur = $foreignLatestSalary['Currency'] ?? 'USD';
 $fYear = $foreignLatestSalary['Year'] ?? null;

@@ -1,3 +1,5 @@
+# tool.html後的內部API，功能包含啟動爬蟲程式和匯入爬蟲資料置資料庫
+
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
