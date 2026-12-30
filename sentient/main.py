@@ -1,3 +1,4 @@
+# 使用CKIP斷詞Dcard評論，為情緒分析的事前工作
 # CkipPos tags: https://ckip-transformers.readthedocs.io/en/latest/main/tag.html
 
 import collections
